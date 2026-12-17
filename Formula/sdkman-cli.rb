@@ -1,8 +1,8 @@
 class SdkmanCli < Formula
   desc "SDKMAN! the Software Development Kit Manager"
   homepage "https://sdkman.io"
-  url "https://github.com/sdkman/sdkman-cli/releases/download/5.24.0/sdkman-cli-5.24.0.zip"
-  sha256 "b765ef213c7b3dd731815e42f398b6e2eef1053b38d32ecc09a9f6d51c8ee948"
+  url "https://github.com/sdkman/sdkman-cli/releases/download/5.24.1/sdkman-cli-5.24.1.zip"
+  sha256 "4f81e288a7fa11708546253a8f551a4612b4444816360e7494831b7d370ac18c"
   license "Apache-2.0"
 
   resource "sdkman_cli_native" do
